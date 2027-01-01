@@ -1,34 +1,44 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shomvel</title>
-<style>
-:root { --bg: #f6f1e7; --ink: #2a2522; --muted: #7a6f66; --accent: #a8322d; }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) { --bg: #181614; --ink: #e8e1d6; --muted: #a39788; --accent: #e0675f; }
-}
-:root[data-theme="dark"] { --bg: #181614; --ink: #e8e1d6; --muted: #a39788; --accent: #e0675f; }
-body {
-  margin: 0; background: var(--bg); color: var(--ink);
-  font-family: "Songti SC", "STSong", "Noto Serif SC", serif; font-size: 18px; line-height: 1.8;
-}
-main { max-width: 680px; margin: 0 auto; padding: 64px 16px; }
-h1 { font-size: 32px; margin: 0 0 24px; }
-ul { list-style: none; padding: 0; }
-li { margin-bottom: 12px; }
-a { color: var(--accent); text-decoration: none; font-weight: 600; }
-a:hover { text-decoration: underline; }
-.meta { color: var(--muted); font-size: 15px; margin-left: .5em; }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blog | Shomvel</title>
+  <meta name="description" content="Writing by Shomvel on machine learning, programming languages and systems.">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="preload" href="assets/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/blog.css">
 </head>
 <body>
-<main>
-<h1>Shomvel</h1>
-<ul>
-  <li><a href="renxun-yuan/">感天动地仁勋冤</a><span class="meta">仿《窦娥冤》第三折 · 2026-11-19</span></li>
-</ul>
-</main>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="assets/mark.svg" alt="">Shomvel</a>
+      <nav aria-label="Main">
+        <a href="index.html" aria-current="page">Blog</a>
+        <a class="profile" href="https://github.com/Shomvel">GitHub
+          <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M3 13 13 3M4 3h9v9" fill="none" stroke="currentColor" stroke-width="1.6"/>
+          </svg>
+        </a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <header class="intro">
+      <h1>Blog</h1>
+      <p>Notes on machine learning, programming languages and systems.</p>
+    </header>
+    <section class="entries" aria-label="Posts">
+      <article class="entry" lang="zh-CN">
+        <time datetime="2026-11-19" lang="en">Nov 19, 2026</time>
+        <h2><a href="renxun-yuan/index.html">感天动地仁勋冤</a></h2>
+        <p>仿关汉卿《窦娥冤》第三折，戏说黄仁勋下台与旧金山百年暴雨。</p>
+        <div class="actions"><a href="renxun-yuan/index.html" lang="en">Read</a></div>
+      </article>
+    </section>
+  </main>
+  <footer class="site-foot">
+    <div class="wrap"><a href="index.html">Shomvel</a><span>© 2027</span></div>
+  </footer>
 </body>
 </html>
